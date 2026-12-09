@@ -15,7 +15,7 @@ To switch back, turn off Classic Studio on the extensions page and refresh Studi
 
 ## What happens to my data?
 
-Classic Studio changes five layout settings in your Studio tab. YouTube loads your reports as usual. The extension doesn't read your analytics figures, collect channel data, access cookies, save anything or send anything anywhere. It only runs on `studio.youtube.com`. All the code it runs is in [classic.js](classic.js).
+Classic Studio changes the Analytics and Content layout settings in your Studio tab. It applies the classic Analytics setting both when the page first loads and when Studio refreshes its channel information. On the channel dashboard and Analytics pages, it asks Studio to load the channel settings needed for Overview early. Studio can reuse that lookup when you open the report. YouTube loads and calculates the figures. The extension accesses no cookies and saves no channel information. It only runs on `studio.youtube.com`. All the code it runs is in [classic.js](classic.js).
 
 The extension uses the old reports that YouTube still ships. If YouTube removes those reports, this can stop working.
 
